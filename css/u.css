@@ -1,0 +1,159 @@
+.header {
+    height: 200px;
+    background-color: rgb(245, 12, 217);
+    font-size: 30px;
+    position: relative;
+}
+
+
+
+.header .container1 {
+    width: 200px;
+    height: 80px;
+    background-color: bisque;
+    position: absolute;
+    top: 33%;
+    left: 10%;
+}
+
+
+
+
+
+.header .container2 {
+    width: 200px;
+    height: 80px;
+    background-color: bisque;
+    position: absolute;
+    top: 33%;
+    left: 32%;
+}
+
+
+
+
+
+
+
+.header .container3 {
+    width: 200px;
+    height: 80px;
+    background-color: bisque;
+    position: absolute;
+    top: 33%;
+    left: 53%;
+}
+
+
+
+
+
+
+
+
+.header .container4 {
+    width: 200px;
+    height: 80px;
+    background-color: bisque;
+    position: absolute;
+    top: 33%;
+    left: 75%;
+}
+
+
+
+
+
+
+
+.body {
+    height: 600px;
+    background-color: rgb(36, 36, 75);
+    position: relative;
+}
+
+
+
+
+
+
+.body .container1 {
+    width: 230px;
+    height: 500px;
+    background-color: aqua;
+    position: absolute;
+    top: 10%;
+    left: 8%;
+}
+
+
+
+
+
+
+
+.body .container22 {
+    width: 30px;
+    height: 500px;
+    background-color: green;
+    position: absolute;
+    top: 10%;
+    left: 31%;
+}
+
+
+.body .container1 {
+    width: 230px;
+    height: 500px;
+    background-color: aqua;
+    position: absolute;
+    top: 10%;
+    left: 8%;
+}
+
+
+
+
+
+.body .container3 {
+    width: 230px;
+    height: 500px;
+    background-color: orange;
+    position: absolute;
+    top: 10%;
+    left: 55%;
+}
+
+
+
+
+
+
+
+.body .container4 {
+    width: 230px;
+    height: 500px;
+    background-color: aqua;
+    position: absolute;
+    top: 10%;
+    left: 78%;
+}
+
+
+.body .container44 {
+    width: 40px;
+    height: 80px;
+    background-color: bisque;
+    position: absolute;
+}
+
+
+
+
+.container1 .container1 {
+    width: 200px;
+    height: 30px;
+    background-color: rgb(238, 12, 12);
+    position: absolute;
+
+}
